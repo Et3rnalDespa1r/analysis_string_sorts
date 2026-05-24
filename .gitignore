@@ -1,0 +1,17 @@
+# CLion и CMake
+.idea/
+cmake-build-debug/
+build/
+CMakeLists.txt.user
+
+# Компиляция
+*.o
+*.obj
+*.exe
+A1
+
+# Python
+__pycache__/
+.venv/
+venv/
+*.pyc
