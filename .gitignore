@@ -1,4 +1,6 @@
 # CLion и CMake
+.DS_Store
+CMakeLists.txt
 .idea/
 cmake-build-debug/
 build/
